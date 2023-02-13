@@ -1,0 +1,2 @@
+Informe:
+Per realitzar aquesta pràctica hem seguit les directrius establertes per tal de crear una compte de GitHub. He creat un repositori al qual aniré actualitzant les meves pràctiques de Jocs Web. Hem creat una llista de issues als que hem afeigit les labels que els hi corresponen i finalment he confirmat que tenia la mateixa versió a local que al repositori.
