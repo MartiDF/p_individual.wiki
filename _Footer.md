@@ -1,0 +1,2 @@
+En aquesta pràctica he aconseguit poder viatjar entre les distintes pantalles. Del menú principal es pot anar a la pràctica 2. Dins la pràctica 2 clicant sobre exit retronem al menú anterior, clicant a sobre de start game, ens demana inscriure un nom i a continuació s'obre el Memory Game, que de moment no funciona. clicant a sobre de "Ves a menú", es retorna al menú anterior.
+També he escrit un codi css per personalitzar una mica la meva pràctica.
