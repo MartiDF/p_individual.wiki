@@ -1,0 +1,3 @@
+Amb el codi importat de "04 Opcions De Joc", que permet que el joc de les cartes funcioni com a tal. És a dir, les cartes ja no són imatges immobils, sinó que es pot interactuar amb elles quan se les clica.
+He implementat el menú d'opcions, amb el qual ara es pot determinar el nombre de parelles de cartes amb les que es vol jugar i també elegir entre tres nivells de dificultats. Aquests afecten al nombre de punts que es perden per error a les partides i la finestra de temps que es té abans de que comenci la partida, per veure el contingut de les cartes.
+Depenent del resultat de la partida poden sortir dos missatges: "Has perdut" o "Has guanyat!!! Amb x punts".
