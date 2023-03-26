@@ -1,0 +1,1 @@
+Amb els arxius de “02 Primera Pantalla”, he modificat el css per a la web del joc memory i he enllaçat les diferents pàgines entre si, de tal forma que es pot anar endavant i enrera entre elles.
