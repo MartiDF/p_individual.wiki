@@ -1,2 +1,4 @@
 En aquest projecte he implementat el joc del memory que abans havia completat amb vue, aquest com amb phaser. He creat els dos modes de joc, un que funciona igual que la versió de vue, el mode bàsic; i també el mode arcade. En aquest mode, la dificultat, que ve determinada per les opcions elegides pel jugador, anirà escalant partida rera partida fins que en algun torn es perdi. Es recompten els punts totals aconseguits.
 Es possible guardar les partides del mode arcade i continuar-les més tard. També existeix una llista amb les tres majors puntuacions aconseguides d'aquest mode.
+
+Link a BAS: https://bas.udg.edu/~u1979277/JocsWeb/memory/
